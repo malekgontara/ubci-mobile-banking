@@ -1,0 +1,4 @@
+{
+  "identifier": "123456",   // correspond au champ `id` dans logintst.csv
+  "password": "azerty123"   // correspond au champ `code` dans logintst.csv
+}
